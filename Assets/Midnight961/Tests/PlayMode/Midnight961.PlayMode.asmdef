@@ -1,0 +1,15 @@
+{
+  "name": "Midnight961.PlayMode",
+  "rootNamespace": "Midnight961.PlayMode",
+  "references": [
+    "Midnight961.Rules",
+    "Midnight961.Flow",
+    "Midnight961.Bootstrap",
+    "Midnight961.Presentation",
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

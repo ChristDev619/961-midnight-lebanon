@@ -1,0 +1,9 @@
+{
+  "name": "Midnight961.Flow",
+  "rootNamespace": "Midnight961.Flow",
+  "references": [
+    "Midnight961.Rules"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Midnight961.EditMode",
+  "rootNamespace": "Midnight961.EditMode",
+  "references": [
+    "Midnight961.Rules",
+    "Midnight961.Flow",
+    "Midnight961.Editor",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "autoReferenced": false,
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Midnight961.Simulation",
+  "rootNamespace": "Midnight961.Simulation",
+  "references": [
+    "Midnight961.Rules"
+  ],
+  "autoReferenced": false
+}

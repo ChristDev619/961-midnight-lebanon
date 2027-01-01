@@ -1,0 +1,8 @@
+{
+  "name": "Midnight961.Infrastructure",
+  "rootNamespace": "Midnight961.Infrastructure",
+  "references": [
+    "Midnight961.Flow"
+  ],
+  "autoReferenced": false
+}

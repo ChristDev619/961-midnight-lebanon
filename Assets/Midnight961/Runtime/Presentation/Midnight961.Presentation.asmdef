@@ -1,0 +1,11 @@
+{
+  "name": "Midnight961.Presentation",
+  "rootNamespace": "Midnight961.Presentation",
+  "references": [
+    "Midnight961.Rules",
+    "Midnight961.Flow",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": false
+}

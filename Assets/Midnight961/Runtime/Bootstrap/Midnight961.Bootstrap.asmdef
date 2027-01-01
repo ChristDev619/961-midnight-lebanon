@@ -1,0 +1,12 @@
+{
+  "name": "Midnight961.Bootstrap",
+  "rootNamespace": "Midnight961.Bootstrap",
+  "references": [
+    "Midnight961.Rules",
+    "Midnight961.Flow",
+    "Midnight961.Simulation",
+    "Midnight961.Infrastructure",
+    "Midnight961.Presentation"
+  ],
+  "autoReferenced": false
+}

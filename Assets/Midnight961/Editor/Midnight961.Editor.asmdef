@@ -1,0 +1,14 @@
+{
+  "name": "Midnight961.Editor",
+  "rootNamespace": "Midnight961.Editor",
+  "references": [
+    "Midnight961.Rules",
+    "Midnight961.Bootstrap",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "autoReferenced": false,
+  "includePlatforms": [
+    "Editor"
+  ]
+}
